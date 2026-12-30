@@ -16,6 +16,8 @@ Tus espectadores canjean puntos del canal de Twitch y el efecto aparece en tu pa
 
 ## Cómo empezar
 
+**[Tutorial paso a paso, con capturas](TUTORIAL.md)**. En resumen:
+
 1. Descarga el instalador y ábrelo. Todavía no está firmado, así que Windows puede avisar de que no lo reconoce: pulsa **Más información** y **Ejecutar de todas formas**.
 2. Pulsa **Conectar** y acepta en Twitch. Necesitas un canal con puntos del canal (afiliado o socio).
 3. Crea las recompensas en Twitch. En **Recompensas** elige una y añade sus efectos.
